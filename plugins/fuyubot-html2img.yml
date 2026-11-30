@@ -4,7 +4,7 @@ summary: HTML / Vue 转图片服务：渲染成 PNG / JPEG 并返回本地文件
 description: |
   注册 `fuyubot.html2img` 服务（方法 `render`），别的插件调用它把一段 HTML / CSS、
   或者一段 Vue 模板（带 data）渲染成图片：默认 JPEG，也可以要 PNG；返回本地文件路径，
-  24 小时后自动清理。
+  24 小时后自动清理。render 入参支持单次 padding 覆盖（0～200），不传则用插件配置。
   渲染器是 hyper-render 的本地 fork（Blitz + Stylo + Taffy + Vello CPU），纯 Rust，
   不需要 Chromium / WebKit / Node / 外部进程。输出超过 Telegram 照片规格
   （10 MB / 宽 + 高 10000 / 长宽比 20:1）时会在日志里提示会被压缩。
@@ -49,3 +49,14 @@ versions:
       linux-aarch64: fuyubot.html2img-0.1.2-linux-aarch64.zip
       android-aarch64: fuyubot.html2img-0.1.2-android-aarch64.zip
       android-x86_64: fuyubot.html2img-0.1.2-android-x86_64.zip
+
+  - version: 0.1.3
+    tag: fuyubot.html2img-v0.1.3
+    assets:
+      windows-x86_64: fuyubot.html2img-0.1.3-windows-x86_64.zip
+      windows-aarch64: fuyubot.html2img-0.1.3-windows-aarch64.zip
+      linux-x86_64: fuyubot.html2img-0.1.3-linux-x86_64.zip
+      macos-aarch64: fuyubot.html2img-0.1.3-macos-aarch64.zip
+      linux-aarch64: fuyubot.html2img-0.1.3-linux-aarch64.zip
+      android-aarch64: fuyubot.html2img-0.1.3-android-aarch64.zip
+      android-x86_64: fuyubot.html2img-0.1.3-android-x86_64.zip
