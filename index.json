@@ -453,8 +453,8 @@
     {
       "id": "xiaoqvan.x",
       "name": "X 解析",
-      "summary": "X / Twitter 解析：图片视频按 Telegram 相册发送，纯文本出 X 风格卡片。",
-      "latest": "0.1.0",
+      "summary": "X / Twitter 解析：自适应多图卡片、引用推文、Grok 翻译与相册发送。",
+      "latest": "0.1.1",
       "detail": "plugins/xiaoqvan.x.json",
       "repo": "xiaoqvan/fuyubot-plugins",
       "tags": [
