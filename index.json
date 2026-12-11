@@ -220,7 +220,7 @@
       "id": "fengyegf.whois",
       "name": "Whois",
       "summary": "查询域名 Whois 信息，渲染成信息卡片并以照片回复。",
-      "latest": "0.1.6",
+      "latest": "0.1.7",
       "detail": "plugins/fengyegf.whois.json",
       "repo": "fengyegf/fy-plugins",
       "tags": [
