@@ -1,0 +1,20 @@
+id: fengyegf.gomoku
+name: 五子棋
+summary: 在 Telegram 私聊中用富文本表格与 AI 下五子棋。
+description: |
+  在 Telegram 私聊中与 AI 下 10×10 五子棋。棋盘使用 Telegram Rich Message
+  表格渲染，点击空位即可落子；支持新对局、悔棋、认输和棋谱展示。
+repo: fengyegf/fy-plugins
+homepage: https://github.com/fengyegf/fy-plugins/tree/main/crates/fuyubot-plugin-gomoku
+tags: [game, gomoku, ai, telegram]
+abi: 6
+depends: []
+versions:
+  - version: 0.1.0
+    tag: fengyegf.gomoku-v0.1.0
+    assets:
+      windows-x86_64: fengyegf.gomoku-0.1.0-windows-x86_64.zip
+      linux-x86_64: fengyegf.gomoku-0.1.0-linux-x86_64.zip
+      macos-aarch64: fengyegf.gomoku-0.1.0-macos-aarch64.zip
+      android-aarch64: fengyegf.gomoku-0.1.0-android-aarch64.zip
+      android-x86_64: fengyegf.gomoku-0.1.0-android-x86_64.zip
