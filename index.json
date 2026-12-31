@@ -76,15 +76,16 @@
     {
       "id": "fengyegf.gomoku",
       "name": "五子棋",
-      "summary": "在 Telegram 私聊中用富文本表格与 AI 下五子棋。",
-      "latest": "0.1.0",
+      "summary": "在 Telegram 私聊与 AI 下五子棋，也可在群里两人轮流对弈。",
+      "latest": "0.1.1",
       "detail": "plugins/fengyegf.gomoku.json",
       "repo": "fengyegf/fy-plugins",
       "tags": [
         "game",
         "gomoku",
         "ai",
-        "telegram"
+        "telegram",
+        "multiplayer"
       ],
       "abis": [
         6
